@@ -25,12 +25,67 @@ body {
     "below below ";
 }
 
+.left {
+  margin-left: 115px;
+  background-color: rgb(255, 255, 255);
+  height: 100%;
+  display: flex;
+  grid-area: left;
+  border-bottom: 2px solid #f4f4f5;
+}
+
+.left ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.left button {
+  height: 25px;
+  border: none;
+  border-radius: 25px;
+  background-color: #edded5;
+}
+
+.left ul li {
+  list-style: none;
+  height: 35px;
+  width: 100px;
+}
+
+.left i {
+  display: none;
+}
+
+.right {
+  display: flex;
+  background-color: #ffffff;
+  grid-area: right;
+}
+
+.right ul {
+  list-style: none;
+  align-items: center;
+  font-size: 18px;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+}
+
+.right ul li:hover {
+  position: relative;
+
+  /* animation-name: anime; */
+  animation-duration: 2s;
+}
+
 .right {
   grid-area: right;
   margin-right: 355px;
   margin-bottom: 0px;
   border-bottom: 2px solid #f4f4f5;
-  background-color: blue;
 }
 
 .right ul {
@@ -51,6 +106,60 @@ body {
 .right ul button:hover {
   background-color: black;
   color: white;
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+  .left {
+    margin: 0;
+    height: 8vh;
+    border: none;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+  }
+  .left ul li:nth-child(2) {
+    display: none;
+  }
+  .left i {
+    display: block;
+    font-size: 2vh;
+    margin-right: 40px;
+  }
+
+  .right ul {
+    display: none;
+  }
+
+  .below ul {
+    padding: 0;
+    margin-left: -120px;
+    margin-top: -220px;
+    padding: 100px 30px 30px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .below ul li h6 {
+    font-size: 3vh;
+    margin-bottom: 10px;
+  }
+  .below ul li p {
+    font-size: 1.5vh;
+  }
+  .below ul li button {
+    font-size: 1.5vh;
+    padding: 20px 100px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    height: 0;
+    width: 0;
+    border: none;
+  }
 }
 
 .below {
@@ -94,58 +203,6 @@ body {
   grid-area: below;
 }
 
-.left {
-  margin-left: 115px;
-  background-color: rgb(255, 255, 255);
-  height: 100%;
-  display: flex;
-  grid-area: left;
-  border-bottom: 2px solid #f4f4f5;
-}
-
-.left ul {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-
-.left button {
-  height: 25px;
-  border: none;
-  border-radius: 25px;
-  background-color: #edded5;
-}
-
-.left ul li {
-  list-style: none;
-  height: 35px;
-  width: 100px;
-}
-
-.right {
-  display: flex;
-  background-color: #ffffff;
-  grid-area: right;
-}
-
-.right ul {
-  list-style: none;
-  align-items: center;
-  font-size: 18px;
-  position: absolute;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 55px;
-}
-
-.right ul li:hover {
-  position: relative;
-
-  /* animation-name: anime; */
-  animation-duration: 2s;
-}
-
 @keyframes anime {
   from {
     transform: translateX(0);
@@ -168,16 +225,6 @@ body {
     "lspace s31 s32 s33 s34 rspace"
     "lspace s4 s4 s4 s4 rspace";
   gap: 55px;
-}
-
-.lspace {
-  background-color: rgb(255, 255, 255);
-  grid-area: lspace;
-}
-
-.space {
-  background-color: #ffffff;
-  grid-area: space;
 }
 
 .s2 {
@@ -324,14 +371,12 @@ body {
   overflow: hidden;
   background-color: rgb(255, 255, 255);
   grid-area: s1;
+  display: flex;
 }
 
 .s1 ul {
   display: flex;
-  animation-name: anime;
-  animation-duration: 18s;
-  animation-iteration-count: infinite;
-  animation-timing-function: linear;
+  animation: anime 20s linear infinite;
 
   margin-top: 95px;
   gap: 65px;
@@ -419,7 +464,6 @@ body {
 .five img:hover {
   transform: scale(1.1);
 }
-
 
 .one ul li,
 .two ul li,
@@ -908,7 +952,6 @@ body {
   background-color: #3f3f47;
   grid-area: l6;
 }
-
 
 /* Harsimran Singh */
 .team {
